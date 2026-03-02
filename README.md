@@ -1,0 +1,2 @@
+# Program-that-will-read-two-numbers-a-and-b-and-check-whether-a-is-divide-b-or-not
+This program reads two numbers, a and b, from the user and checks whether a is divisible by b or not. After taking the input, the program uses the modulus operator to find the remainder when a is divided by b. If the remainder is zero, it means a is divisible by b. Otherwise, it is not divisible. Finally, the result is displayed on the screen.
